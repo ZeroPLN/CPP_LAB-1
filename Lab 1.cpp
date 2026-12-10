@@ -317,7 +317,7 @@ int main() {
       std::cout << "Введите числа для проверки" << std::endl;
       std::cout << "Введите a -> ";
       input(a);
-      std::cout << "Введите b ->";
+      std::cout << "Введите b -> ";
       input(b);
       std::cout << "Введите c -> ";
       input(c);
@@ -335,7 +335,7 @@ int main() {
       int x;
       std::cout << "Введите число -> ";
       input(x);
-      std::cout << "Число делится на 3 или 5(0-нет/1-да) -> " 
+      std::cout << "Число делится на 3 ИЛИ 5(0-нет/1-да) -> " 
         << is35(x) << std::endl;
       break;
     }
@@ -343,11 +343,11 @@ int main() {
       int x;
       int y;
       int z;
-      std::cout << "Введите -> x";
+      std::cout << "Введите x -> ";
       input(x);
-      std::cout << "Введите -> y";
+      std::cout << "Введите y -> ";
       input(y);
-      std::cout << "Введите -> z";
+      std::cout << "Введите z -> ";
       input(z);
       std::cout << "максимальное число -> " << max3(x, y, z) << std::endl;
       break;
