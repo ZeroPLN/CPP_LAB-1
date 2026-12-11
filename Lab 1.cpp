@@ -3,9 +3,7 @@
 #include <iostream>
 #include <limits>
 #include <string>
-// нечетный вариант
 
-// Очистка потока при ошибке ввода.
 void clear_input() {
   if (std::cin.eof()) {
     std::exit(0);
@@ -14,7 +12,7 @@ void clear_input() {
   std::cin.ignore(std::numeric_limits<std::streamsize>::max(), '\n');
   std::cout << "Ошибка ввода. Повторите -> ";
 }
-// доп. функции для ввода различных типов данных
+
 void input(int& x) {
   while (!(std::cin >> x)) {
     clear_input();
@@ -39,7 +37,7 @@ void input(char& x) {
   }
 }
 
-// Функции задания 1
+
 double fraction(double x){
   return x - static_cast<int>(x);
 }
@@ -64,7 +62,7 @@ bool isEqual(int a, int b, int c){
   }
 }
 
-// Функции задания 2
+
 int abs(int x){
   if (x < 0){
     return -x;
@@ -114,7 +112,6 @@ std::string day(int x) {
     }
 }
 
-// Функции задания 3
 std::string listNums(int x) {
   std::string result;
   for (int i = 0; i <= x; i++) {
@@ -167,7 +164,6 @@ void rightTriangle(int x) {
   }
 }
 
-// Функция для заполнения массива с клавиатуры
 void fill_array(int arr[], int size) {
   std::cout << "Введите элементы массива через пробел: ";
   for (int i = 0; i < size; ++i) {
@@ -175,7 +171,6 @@ void fill_array(int arr[], int size) {
   }
 }
 
-//вывод массива
 void print_array(int arr[], int size) {
   for (int i = 0; i < size; ++i) {
     std::cout << arr[i] << " ";
@@ -183,7 +178,6 @@ void print_array(int arr[], int size) {
   std::cout << std::endl;
 }
 
-// Функции задания 4
 int findFirst(int arr[], int size, int x) {
   for (int i = 0; i < size; ++i) {
     if (arr[i] == x) {
